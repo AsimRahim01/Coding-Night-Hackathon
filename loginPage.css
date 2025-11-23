@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+#loginPage {
+    margin: 50px auto;
+    width: 60%;
+    height: 600px;
+    display: flex;
+    padding: 14px;
+    border: 1px solid #c2c2c4;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 25px;
+}
+
+#loginPageImg {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    background-image: linear-gradient(180deg, #614CEF, #1F184D);
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+#loginPageImg>img {
+    height: 70%;
+    background-image: url("./Assets/19197947.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#loginPageImg>p {
+    text-align: center;
+    color: #fff;
+}
+
+#loginPageImgContent {
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    font-family: "Roboto", sans-serif;
+}
+
+#loginPageImgContent p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+#loginPageContent {
+    padding: 20px;
+    width: 55%;
+    font-family: "Roboto", sans-serif;
+}
+
+#loginPageContent h2 {
+    font-size: 32px;
+
+}
+
+#loginPageContent p {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+
+}
+
+#loginPagePrimeryBtn {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+#loginPageBtn {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 24px;
+    border: 1px solid #c2c2c4;
+    color: #6c7275;
+    background: transparent;
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+#loginPageBtn:hover {
+    color: #fff;
+    background-color: #6952ff;
+}
+
+.fa-brands {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+
+#loginInput {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+#loginInput input {
+    caret-color: #6952ff;
+    outline: none;
+    padding: 16px;
+    margin-top: 12px;
+
+}
+
+#loginBtn {
+    cursor: pointer;
+    padding: 12px;
+    font-size: 18px;
+    margin-top: 20px;
+    border: 1px solid #c2c2c4;
+    color: #6c7275;
+    background: transparent;
+    border-radius: 24px;
+}
+
+#loginBtn:hover {
+    color: #fff;
+    background-color: #6952ff;
+}
+
+#forgetPassword{
+    display: block;
+    text-align: end;
+    color: #6952ff;
+    margin-top: 12px;
+    font-size: 14px;
+    font-family: "Roboto";
+}
+.dontHaveAccount{
+    text-align: center;
+    margin-top: 20px;
+}
+.spnColor{
+    font-family: "Roboto";
+    color: #6952ff;
+    margin-left: 5px;
+}
+/* Responsive */
+@media (max-width: 992px) {
+    #loginPageContent {
+        width: 100%;
+
+    }
+
+    #loginPageImg {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #loginPageContent {
+        padding: 20px;
+    }
+
+    #twoInputs {
+        flex-direction: column;
+    }
+
+    #loginBtn {
+        font-size: 16px;
+    }
+}

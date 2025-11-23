@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signUp.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="signUpPage">
+        <div id="signUpPageImg">
+            <img src="" alt="">
+            <div id="signUpPageImgContent">
+                <p>Join and Make Friend</p>
+            </div>
+        </div>
+        <div id="signUpPageContent">
+            <h2>LET’S GET STARTED</h2>
+            <p>
+                Connect with friends, share your thoughts, and explore exciting content.
+                Create your account and start your social journey today.
+            </p>
+
+            <div id="signUpInput">
+                <input type="text" required placeholder="User Name" id="userName">
+                <div id="twoInputs">
+                    <div class="inputBox">
+                        <input type="text" placeholder="First Name" id="fName">
+
+                    </div>
+
+                    <div class="inputBox">
+                        <input type="text" placeholder="Last Name" id="lName">
+
+                    </div>
+                </div>
+                <input type="email" required placeholder="Enter Your Email" id="email">
+                <div id="twoInputs">
+                    <div class="inputBox">
+                        <input type="password" placeholder="Enter Password" id="password">
+                        <i class="fa-solid fa-eye togglePass"></i>
+                    </div>
+
+                    <div class="inputBox">
+                        <input type="password" placeholder="Confirm Password" id="cPassword">
+                        <i class="fa-solid fa-eye toggleCPass"></i>
+                    </div>
+                </div>
+
+                <p id="agree">By clicking Agree & Join, you agree to the User Agreement, Privacy Policy, and Cookie
+                    Policy.
+                </p>
+                <button id="signUpBtn">Agree & Join</button>
+            </div>
+            <span class="or">or</span>
+            <div id="signUpPagePrimeryBtn">
+                <a href="https://www.google.com/" target="_blank" id="signUpPageBtn">
+                    <i class="fa-brands fa-google"></i>
+                    Sign In with Google</a>
+            </div>
+            <p class="dontHaveAccount">Already on our Web?<span class="spnColor"><a href="./loginPage.html">Log In
+                    </a></span></p>
+
+
+        </div>
+    </div>
+    <script src="signUpPage.js"></script>
+</body>
+
+</html>

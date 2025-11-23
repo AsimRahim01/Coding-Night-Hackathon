@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+#signUpPage {
+    margin: 50px auto;
+    width: 60%;
+    height: 650px;
+    display: flex;
+    padding: 14px;
+    border: 1px solid #c2c2c4;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 25px;
+}
+
+#signUpPageImg {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    width: 48%;
+    height: 100%;
+    background-image: linear-gradient(180deg, #614CEF, #1F184D);
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+#signUpPageImg>img {
+    height: 50%;
+    background-image: url("./Assets/signup.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#signUpPageImg>p {
+    text-align: center;
+    color: #fff;
+}
+
+#signUpPageImgContent {
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto", sans-serif;
+    margin-bottom: 40px;
+}
+
+#signUpPageImgContent p:first-child {
+    width: 70%;
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+#signUpPageImgContent p {
+    font-family: "Roboto", sans-serif;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+#signUpPageContent {
+    padding: 20px;
+    width: 55%;
+    font-family: "Roboto", sans-serif;
+}
+
+#signUpPageContent h2 {
+    font-size: 32px;
+
+}
+
+#signUpPageContent p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+
+}
+
+#signUpInput {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+#signUpInput input {
+    caret-color: #6952ff;
+    outline: none;
+    padding: 16px;
+    margin-top: 12px;
+
+}
+
+#twoInputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;        
+}
+
+.inputBox {
+    position: relative;
+    width: 100%;
+}
+
+.inputBox input {
+    width: 100%;
+    padding-right: 40px; 
+}
+
+.inputBox i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+}
+
+#agree {
+    font-family: "Roboto", sans-serif;
+    margin-top: 10px;
+    font-size: 13px !important;
+    text-align: center;
+}
+
+#signUpBtn {
+    cursor: pointer;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 20px;
+    border: 1px solid #c2c2c4;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    background-color: #6952ff;
+    border-radius: 24px;
+}
+
+#signUpBtn:hover {
+    opacity: 0.9;
+
+}
+
+.dontHaveAccount {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.spnColor {
+    font-family: "Roboto";
+    color: #6952ff;
+    margin-left: 5px;
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #6c7275;
+    margin-top: 10px;
+}
+
+#signUpPageBtn {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 24px;
+    border: 1px solid #c2c2c4;
+    color: #6c7275;
+    background: transparent;
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.fa-brands {
+    margin-right: 10px;
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    #signUpPageContent {
+        width: 100%;
+
+    }
+
+    #signUpPageImg {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #signUpPageContent {
+        padding: 20px;
+    }
+
+    #twoInputs {
+        flex-direction: column;
+    }
+
+    #signUpBtn {
+        font-size: 16px;
+    }
+}
